@@ -1,8 +1,8 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/rapier-E4iGNDrm.js","assets/index-CTfEbLlb.js","assets/index-Bn_9_iny.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/rapier-CiY7m1Ap.js","assets/index-DH9hnmVJ.js","assets/index-Df6ckWCG.css"])))=>i.map(i=>d[i]);
 var __defProp = Object.defineProperty;
 var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
 var __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);
-import { _ as Th, r as un, j as Ge, __tla as __tla_0 } from "./index-CTfEbLlb.js";
+import { _ as Th, r as un, j as Ge, __tla as __tla_0 } from "./index-DH9hnmVJ.js";
 let Dn, ra, jl, Qu, sh, EA, xr, Qr, $l, ri, hl, lh, as, Hi, nh, ec, rh, ju, _i, Ku, gl, MA, va, Zr, ss, $u, Ju, dl, na, Gu, xn, Wu, mt, ta, Yl, Ql, Jl, pl, Jt, Tr, yr, Xt, ml, Xu, dh, ih, nc, fl, Zl, Wl, Xl, Hu, B, tc, xa, AA, TA, uC, ia, th, Kl, oh, Jr, wl, Gt, uh, os, ea, ql, ah, Vu, Yu, ic, qu, zu, eh, Ni, dn, ul, Wi, Zu, _l, ch;
 let __tla = Promise.all([
   (() => {
@@ -22277,14 +22277,15 @@ void main() {
       return `${Math.floor(e)},${Math.floor(t)}`;
     }
     generateTerrain() {
-      const e = Ft.getWorldBounds();
-      for (let a = Math.floor(e.left); a <= Math.ceil(e.right); a++) this.createTile(a, e.surface, Pt.GRASS);
-      const t = 4, n = 4, r = 1, s = 3;
-      for (let a = t; a < t + n; a++) for (let o = s; o < s + r; o++) this.createTile(a, o, Pt.CONCRETE);
-      this.createJunkShop(t, s + r);
-      for (let a = Math.floor(e.left); a <= Math.ceil(e.right); a++) for (let o = Math.floor(e.bottom); o <= e.surface; o++) if (o < e.surface) {
-        const l = e.surface - o, c = Oi.generateRandomTileForDepth(l);
-        this.createTile(a, o, c);
+      const e = Ft.getWorldBounds(), t = 4, n = 4;
+      for (let r = Math.floor(e.left); r <= Math.ceil(e.right); r++) {
+        const s = r >= t && r < t + n;
+        this.createTile(r, e.surface, s ? Pt.CONCRETE : Pt.GRASS);
+      }
+      this.createJunkShop(t, 1);
+      for (let r = Math.floor(e.left); r <= Math.ceil(e.right); r++) for (let s = Math.floor(e.bottom); s <= e.surface; s++) if (s < e.surface) {
+        const a = e.surface - s, o = Oi.generateRandomTileForDepth(a);
+        this.createTile(r, s, o);
       }
     }
     createTile(e, t, n) {
@@ -22470,7 +22471,7 @@ void main() {
         mesh: o,
         interactionZone: {
           x: e - 1,
-          y: t - 1,
+          y: 0,
           width: 6,
           height: 4
         }
@@ -24296,7 +24297,7 @@ void main() {
       return window.addEventListener("resize", n), n;
     }
     static async createGameState(e) {
-      await Th(() => import("./rapier-E4iGNDrm.js").then(async (m) => {
+      await Th(() => import("./rapier-CiY7m1Ap.js").then(async (m) => {
         await m.__tla;
         return m;
       }), __vite__mapDeps([0,1,2]));

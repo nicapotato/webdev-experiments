@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/SnakeSinglePlayerPage-B6BvfgIN.js","assets/button-8OjiMWo2.js","assets/utils-hEmDCS6v.js","assets/badge-Cwx63W0W.js","assets/snake-game-multiplayer-CvBkv9C2.js","assets/gin-DHzzR3IR.js","assets/SnakePlayBackground-D2A9n-5U.js","assets/createLucideIcon-B-fwfbSI.js","assets/rotate-ccw-CpwZw8vN.js","assets/grid-3x3-CrHRncxf.js","assets/TypingPage-CIvrcHAo.js","assets/TickTackToePage-CiblB9q_.js","assets/page-Bq_cGb6d.js","assets/chess-game-multiplayer-XMnaIFi4.js","assets/checkers-game-multiplayer-BKVBYG5z.js","assets/fighter-game-multiplayer-DyF09_Ov.js","assets/multiplayer-join-gate-DSSDGvMA.js","assets/users-CtM-z51a.js","assets/arrow-left-B1NerOay.js","assets/page-CkEhbF7Y.js","assets/player-utils-sDKa8flh.js","assets/wifi-jpZboLVg.js","assets/page-BfJf0rgm.js","assets/turn-notification-sound-D0q41chZ.js","assets/page-yy7bhc1Q.js","assets/page-_hiLxhbq.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/SnakeSinglePlayerPage-DUq6SeJZ.js","assets/button-CwpozqyT.js","assets/utils-C7WZTbYS.js","assets/badge-QywTVXCg.js","assets/snake-game-multiplayer-DAHIRs29.js","assets/gin-DHzzR3IR.js","assets/SnakePlayBackground-DD9cCTAP.js","assets/createLucideIcon-CDd__9vR.js","assets/rotate-ccw-BXVyDGRk.js","assets/grid-3x3-DyX_pML-.js","assets/TypingPage-BOcjgutf.js","assets/TickTackToePage-CyURuTwM.js","assets/page-B6J-0NaB.js","assets/chess-game-multiplayer-XMnaIFi4.js","assets/checkers-game-multiplayer-BKVBYG5z.js","assets/fighter-game-multiplayer-DyF09_Ov.js","assets/multiplayer-join-gate-CBwi0OBP.js","assets/users-B52lBdlb.js","assets/arrow-left-CNbwTKBZ.js","assets/page-CNDiZ67n.js","assets/player-utils-sDKa8flh.js","assets/wifi-DbOW3JRr.js","assets/page-ClSGT7CI.js","assets/turn-notification-sound-DCvQyRqf.js","assets/page-CUMM0yLn.js","assets/page-D3AnaG-v.js"])))=>i.map(i=>d[i]);
 let e1, p0, Ol, U, Pb, la, rd, b1, ay, S1, At, b0, Gt, i1, ja, S, u1, Ib, Fb, yv, v, E1, Lr, x1;
 let __tla = (async () => {
   function D0(e, t) {
@@ -13263,12 +13263,12 @@ Please change the parent <Route path="${R}"> to <Route path="${R === "/" ? "*" :
         })
       ]
     });
-  }, s1 = v.lazy(() => la(() => import("./page-DxmutO-I.js").then(async (m) => {
+  }, s1 = v.lazy(() => la(() => import("./page-DsteMSDk.js").then(async (m) => {
     await m.__tla;
     return m;
-  }), [])), r1 = v.lazy(() => la(() => import("./SnakeSinglePlayerPage-B6BvfgIN.js"), __vite__mapDeps([0,1,2,3,4,5,6,7,8,9])).then((e) => ({
+  }), [])), r1 = v.lazy(() => la(() => import("./SnakeSinglePlayerPage-DUq6SeJZ.js"), __vite__mapDeps([0,1,2,3,4,5,6,7,8,9])).then((e) => ({
     default: e.default
-  }))), o1 = v.lazy(() => la(() => import("./TypingPage-CIvrcHAo.js"), __vite__mapDeps([10,1,2]))), f1 = v.lazy(() => la(() => import("./TickTackToePage-CiblB9q_.js"), __vite__mapDeps([11,1,2]))), d1 = v.lazy(() => la(() => import("./page-Bq_cGb6d.js"), __vite__mapDeps([12,2,7,3,4,5,13,14,15,16,17,18]))), h1 = v.lazy(() => la(() => import("./page-CkEhbF7Y.js"), __vite__mapDeps([19,1,2,4,5,20,16,6,18,7,17,9,21]))), m1 = v.lazy(() => la(() => import("./page-BfJf0rgm.js"), __vite__mapDeps([22,23,13,5,20,16]))), y1 = v.lazy(() => la(() => import("./page-yy7bhc1Q.js"), __vite__mapDeps([24,23,13,5,14,20,16]))), p1 = v.lazy(() => la(() => import("./page-_hiLxhbq.js"), __vite__mapDeps([25,1,2,15,5,20,16,7,21,8,17,9])));
+  }))), o1 = v.lazy(() => la(() => import("./TypingPage-BOcjgutf.js"), __vite__mapDeps([10,1,2]))), f1 = v.lazy(() => la(() => import("./TickTackToePage-CyURuTwM.js"), __vite__mapDeps([11,1,2]))), d1 = v.lazy(() => la(() => import("./page-B6J-0NaB.js"), __vite__mapDeps([12,2,7,3,4,5,13,14,15,16,17,18]))), h1 = v.lazy(() => la(() => import("./page-CNDiZ67n.js"), __vite__mapDeps([19,1,2,4,5,20,16,6,18,7,17,9,21]))), m1 = v.lazy(() => la(() => import("./page-ClSGT7CI.js"), __vite__mapDeps([22,23,13,5,20,16]))), y1 = v.lazy(() => la(() => import("./page-CUMM0yLn.js"), __vite__mapDeps([24,23,13,5,14,20,16]))), p1 = v.lazy(() => la(() => import("./page-D3AnaG-v.js"), __vite__mapDeps([25,1,2,15,5,20,16,7,21,8,17,9])));
   function g1() {
     return S.jsxs(mb, {
       attribute: "class",

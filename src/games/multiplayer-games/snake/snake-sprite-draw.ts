@@ -1,5 +1,5 @@
 /**
- * Canvas drawing for snake-spritesheet-ii.png: 3×3 grid of 64×64 px tiles (sheet 192×192).
+ * Canvas drawing for snake-spritesheet-iii.png: 3×3 grid of 32×32 px tiles (sheet 96×96).
  * Source rects are fixed per tile so adjacent art does not bleed into draws.
  *
  * Tiles: 0 head, 1 head eating (neck down), 2 corner (top + right connections),
@@ -14,7 +14,7 @@ export interface SpritePosition {
 }
 
 /** One sprite cell in the sheet (and nominal art size). */
-export const SNAKE_TILE_PX = 64;
+export const SNAKE_TILE_PX = 32;
 
 const SNAKE_SHEET_COLS = 3;
 
@@ -219,6 +219,7 @@ export function drawSpriteTile(
   const cx = destX + cellSize / 2;
   const cy = destY + cellSize / 2;
   ctx.save();
+  ctx.imageSmoothingEnabled = false;
   ctx.translate(cx, cy);
   ctx.rotate(rotation);
   ctx.drawImage(

@@ -64,29 +64,25 @@ export class GameTerrain {
   private generateTerrain() {
     const worldBounds = GamePhysics.getWorldBounds();
 
-    // Create grass tiles on the surface for aesthetics
+    const shopStartX = 4;
+    const shopWidth = 4;
+
+    // Create grass tiles on the surface; concrete pad under the junk shop
     for (
       let x = Math.floor(worldBounds.left);
       x <= Math.ceil(worldBounds.right);
       x++
     ) {
-      this.createTile(x, worldBounds.surface, TileType.GRASS);
+      const underShop = x >= shopStartX && x < shopStartX + shopWidth;
+      this.createTile(
+        x,
+        worldBounds.surface,
+        underShop ? TileType.CONCRETE : TileType.GRASS,
+      );
     }
 
-    // Create floating platform (4 tiles wide, 1 tile high, on right side)
-    const platformStartX = 4; // Right side of the world
-    const platformWidth = 4;
-    const platformHeight = 1;
-    const platformBaseY = 3; // 3 tiles above surface
-
-    for (let x = platformStartX; x < platformStartX + platformWidth; x++) {
-      for (let y = platformBaseY; y < platformBaseY + platformHeight; y++) {
-        this.createTile(x, y, TileType.CONCRETE);
-      }
-    }
-
-    // Create junk shop building on top of platform
-    this.createJunkShop(platformStartX, platformBaseY + platformHeight);
+    // Junk shop sits on the surface pad (mesh base at y = 1)
+    this.createJunkShop(shopStartX, 1);
 
     // Create randomized tiles underground with depth-based distribution
     for (
@@ -516,7 +512,7 @@ export class GameTerrain {
       // No collider or rigidBody - player can pass through
       interactionZone: {
         x: platformX - 1, // Extend interaction zone around the building
-        y: platformY - 1,
+        y: 0, // Surface driving height
         width: buildingWidth + 2,
         height: buildingHeight + 2,
       },
